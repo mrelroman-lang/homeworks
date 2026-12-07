@@ -5,7 +5,7 @@
 # 3. Вывод данных для подключения в отдельный файл outputs.tf 
 
 # Задание из 15.2.md
-# 4. Создание бакета с использованием IAM-токена
+# 4. Создание ведра
 
 resource "yandex_storage_bucket" "public" {
   bucket    = var.bucket_name
