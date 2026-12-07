@@ -4,7 +4,7 @@
 
 Создать бакет Object Storage и разместить в нём файл с картинкой:
 
-Добавим в ![main.tf](./terraform2/main.tf)  блок для backet
+Добавим в ![](./terraform2/main.tf)  блок для backet
 
 
 ```
@@ -67,6 +67,8 @@ resource "yandex_storage_object" "image" {
   ```
 
 **Создать сетевой балансировщик и подключить группу к сетевому балансировщику:**
+
+Через отдельный файл load_balancer ![](./load_balancer.tf) 
 
 ![](./assets/2.png)
 
